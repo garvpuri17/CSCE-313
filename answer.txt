@@ -1,0 +1,10 @@
+PA1 Report — Execution Time vs File Size
+
+Data: see times.csv
+Plot: see timings.png
+
+Observation:
+Execution time increases roughly linearly with file size.
+
+Bottleneck (1–2 sentences):
+Throughput is limited by FIFO IPC overhead and per-chunk request/response round-trips (user↔kernel copies and context switches). With small buffercapacity, the number of messages dominates total time rather than disk speed.
